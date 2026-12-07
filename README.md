@@ -107,7 +107,7 @@ The kite position data is derived from measurements taken by Pixhawk® unit 0 an
 
 ## References
 
-<a name="Oehler2018b">[1]</a> Johannes Oehler, Roland Schmehl: "Aerodynamic characterization of a soft kite by in situ flow measurement". Wind Energy Science, vol. 4, no. 1, pp. 1-21, 2018. [https://doi.org/10.5194/wes-2018-46](https://doi.org/10.5194/wes-2018-46)
+<a name="Oehler2018b">[1]</a> Johannes Oehler, Roland Schmehl: "Aerodynamic characterization of a soft kite by in situ flow measurement". Wind Energy Science, vol. 4, no. 1, pp. 1-21, 2018. [https://doi.org/10.5194/wes-4-1-2019](https://doi.org/10.5194/wes-4-1-2019)
 
 <a name="Vlugt2013">[2]</a> Rolf van der Vlugt, Johannes Peschel, Roland Schmehl: "Design and Experimental Characterization of a Pumping Kite Power System". In: Uwe Ahrens, Moritz Diehl, Roland Schmehl (eds.) Airborne Wind Energy. Green Energy and Technology, chap. 23, pp. 403-425, Springer, Berlin Heidelberg, 2013. [https://doi.org/10.1007/978-3-642-39965-7_23](https://doi.org/10.1007/978-3-642-39965-7_23)
 
